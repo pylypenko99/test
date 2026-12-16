@@ -2,3 +2,4 @@ saper
 *.o
 .zig-cache/
 zig-out/
+mini
