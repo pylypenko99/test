@@ -3,3 +3,4 @@ saper
 .zig-cache/
 zig-out/
 mini
+tiny
